@@ -1,0 +1,53 @@
+{
+    "id": "com.autopost.app",
+    "name": "AutoPost - Discord Bot Manager",
+    "short_name": "AutoPost",
+    "description": "Manage Discord autopost bots from anywhere",
+    "start_url": "/autopost/",
+    "display": "standalone",
+    "display_override": [
+        "window-controls-overlay",
+        "standalone",
+        "minimal-ui"
+    ],
+    "background_color": "#0a0e17",
+    "theme_color": "#6366f1",
+    "orientation": "portrait-primary",
+    "categories": [
+        "productivity",
+        "utilities",
+        "social"
+    ],
+    "prefer_related_applications": false,
+    "lang": "id",
+    "dir": "ltr",
+    "scope": "/autopost/",
+    "icons": [
+        {
+            "src": "assets/img/pwa/icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "any"
+        },
+        {
+            "src": "assets/img/pwa/icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any maskable"
+        }
+    ],
+    "screenshots": [
+        {
+            "src": "assets/img/pwa/screenshot-1.png",
+            "sizes": "1280x720",
+            "type": "image/png",
+            "form_factor": "wide"
+        },
+        {
+            "src": "assets/img/pwa/icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "form_factor": "narrow"
+        }
+    ]
+}
