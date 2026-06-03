@@ -1,0 +1,22 @@
+# AutoPost URL Router
+RewriteEngine On
+
+# If the request is for an existing file or directory, serve it directly
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# account-detail with path-based username: /account-detail/username -> account-detail.php
+RewriteRule ^account-detail/([^/]+)/?$ account-detail.php [L,QSA,E=ACCOUNT_USERNAME:$1]
+
+# Remove .php extension for all other pages
+RewriteCond %{REQUEST_FILENAME}.php -f
+RewriteRule ^(.+)$ $1.php [L,QSA]
+
+# Custom error document
+ErrorDocument 404 /404.php
+
+# Deny access to sensitive files
+<FilesMatch "\.(env|log|sql)$">
+    Require all denied
+</FilesMatch>

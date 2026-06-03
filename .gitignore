@@ -1,0 +1,72 @@
+# ============================================================
+# AutoPost - .gitignore
+# ============================================================
+
+# === KONFIGURASI SENSITIF ===
+# JANGAN pernah commit config dengan credential asli!
+# Buat salinan: cp config.php config.example.php (tanpa credential)
+# config.php  # Uncomment ini jika config berisi credential production
+
+# Config cloud/production (berisi credential hosting)
+configcloud.php
+
+# === FILE BACKUP ===
+*.bak
+*_backup*.php
+payment_backup_midtrans.php
+
+# === FILE UPLOAD / GAMBAR PRIBADI ===
+qris dana.jpeg
+qris gopay.png
+
+# === LOG FILES ===
+*.log
+logs/
+
+# === ARSIP & ZIP ===
+*.zip
+*.tar.gz
+*.rar
+
+# === DEPENDENCY & PACKAGE MANAGER ===
+vendor/
+node_modules/
+composer.lock
+
+# === CACHE ===
+.cache/
+cache/
+*.cache
+
+# === IDE & EDITOR ===
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# === ENVIRONMENT ===
+.env
+.env.local
+.env.production
+
+# === PHP DEBUG ===
+xdebug.log
+php_errors.log
+
+# === TEMPORARY FILES ===
+tmp/
+temp/
+*.tmp
+*.temp
+
+# === SISTEM OPERASI ===
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
